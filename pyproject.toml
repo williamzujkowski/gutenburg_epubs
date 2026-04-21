@@ -10,7 +10,7 @@ requires-python = ">=3.9"
 dependencies = [
     "httpx>=0.24",
     "beautifulsoup4>=4.12",
-    "lxml>=4.9",
+    "lxml>=6.1.0",
     "tqdm>=4.65",
     "robotexclusionrulesparser>=1.6",
     "tenacity>=8.2",
